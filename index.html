@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор BMI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 Калькулятор BMI</h1>
+            <p class="subtitle">Индекс массы тела</p>
+        </header>
+
+        <div class="calculator">
+            <div class="input-group">
+                <label for="weight">Вес (кг)</label>
+                <input 
+                    type="number" 
+                    id="weight" 
+                    placeholder="Введите вес"
+                    min="1"
+                    max="500"
+                    step="0.1"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="height">Рост (см)</label>
+                <input 
+                    type="number" 
+                    id="height" 
+                    placeholder="Введите рост"
+                    min="50"
+                    max="250"
+                    step="0.1"
+                >
+            </div>
+
+            <button id="calculateBtn" class="btn-primary">Рассчитать</button>
+
+            <div id="result" class="result hidden">
+                <div class="result-header">
+                    <h2>Ваш результат</h2>
+                </div>
+                <div class="result-value">
+                    <span id="bmiValue">0</span>
+                    <span class="bmi-label">BMI</span>
+                </div>
+                <div id="bmiCategory" class="bmi-category"></div>
+                <div id="bmiDescription" class="bmi-description"></div>
+            </div>
+
+            <div class="bmi-scale">
+                <div class="scale-item underweight">
+                    <span class="scale-label">Недостаток</span>
+                    <span class="scale-range">&lt; 18.5</span>
+                </div>
+                <div class="scale-item normal">
+                    <span class="scale-label">Норма</span>
+                    <span class="scale-range">18.5 - 24.9</span>
+                </div>
+                <div class="scale-item overweight">
+                    <span class="scale-label">Избыток</span>
+                    <span class="scale-range">25 - 29.9</span>
+                </div>
+                <div class="scale-item obese">
+                    <span class="scale-label">Ожирение</span>
+                    <span class="scale-range">≥ 30</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
